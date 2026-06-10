@@ -1,27 +1,15 @@
 # AI Architecture Patterns
 
-Reference architectures, implementation patterns, and field notes for enterprise AI systems.
+Reference architectures and field notes for enterprise AI, GenAI, and agentic systems.
 
-## Focus Areas
+This repository converts Medium articles on Generative AI, AI agents, Amazon Q, and AWS-enabled AI patterns into reusable diagrams and architecture notes.
 
-- Agentic AI architectures
-- Multi-agent systems
-- Enterprise AI platforms
-- AI governance
-- LLMOps
-- AI security
-- Evaluation frameworks
+## Catalog
 
-## Reference Architectures
-
-- Enterprise Copilot
-- Agentic Assistant
-- AI Contact Center
-- RAG Platform
-- AI Governance Layer
-
----
-
-Author: Prarthit Mehta  
-Cloud & AI Transformation Leader | AWS Ambassador
-
+| Pattern | Focus |
+|---|---|
+| Five Pillars of Generative AI | Enterprise AI operating model |
+| AI Agent LLM Types | Model selection for agentic systems |
+| Enterprise Copilot | Knowledge, identity, tools, and governance |
+| Amazon Q Data Integration | Natural language data integration workflow |
+| Generative AI Industry Patterns | Horizontal enterprise use cases |

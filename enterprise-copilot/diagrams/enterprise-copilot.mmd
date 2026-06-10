@@ -1,0 +1,12 @@
+flowchart TD
+    U[Enterprise User] --> UI[Copilot Interface]
+    UI --> ID[Identity & RBAC]
+    UI --> O[Agent Orchestrator]
+    O --> R[RAG / Knowledge Retrieval]
+    O --> T[Enterprise Tools & APIs]
+    O --> G[Guardrails & Policy]
+    R --> D[Enterprise Data Sources]
+    T --> S[Systems of Record]
+    G --> A[Audit & Monitoring]
+    O --> L[LLM]
+    L --> UI

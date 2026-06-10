@@ -1,0 +1,8 @@
+flowchart LR
+    U[Data Engineer] --> Q[Natural Language Request]
+    Q --> AQ[Amazon Q Assistance]
+    AQ --> G[AWS Glue Job / Visual ETL]
+    G --> S[Source Data]
+    G --> T[Transformations]
+    T --> D[Target Data Store]
+    G --> M[Monitoring & Validation]
