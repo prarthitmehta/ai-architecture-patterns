@@ -1,48 +1,27 @@
 # AI Architecture Patterns
 
-A curated collection of reference architectures, implementation patterns, and field notes for enterprise AI systems.
+Reference architectures, implementation patterns, and field notes for enterprise AI systems.
 
-## Topics Covered
+## Focus Areas
 
-- Agentic AI Architectures
-- Multi-Agent Systems
-- Enterprise AI Platforms
-- AI Governance
-- Prompt Engineering Patterns
-- Evaluation Frameworks
+- Agentic AI architectures
+- Multi-agent systems
+- Enterprise AI platforms
+- AI governance
 - LLMOps
-- AI Security
+- AI security
+- Evaluation frameworks
 
 ## Reference Architectures
 
-### Agentic Enterprise Assistant
-
-- Knowledge Layer
-- Retrieval Layer
-- Agent Orchestration Layer
-- Tool Integration Layer
-- Governance Layer
-
-### AI Contact Center
-
-- Voice AI
-- Knowledge Retrieval
-- Sentiment Analysis
-- Human Escalation
-
-### Enterprise Copilot
-
-- Identity Integration
-- RBAC
-- RAG
-- Workflow Automation
-
-## Field Notes
-
-Practical learnings from enterprise AI deployments, architecture reviews, and transformation programs.
+- Enterprise Copilot
+- Agentic Assistant
+- AI Contact Center
+- RAG Platform
+- AI Governance Layer
 
 ---
 
-Author: Prarthit Mehta
-Cloud & AI Transformation Leader
-AWS Ambassador
+Author: Prarthit Mehta  
+Cloud & AI Transformation Leader | AWS Ambassador
+
